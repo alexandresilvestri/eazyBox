@@ -6,7 +6,7 @@ import { FloatingField } from '@/components/ui-x/FloatingField'
 import { Mark } from '@/components/ui-x/Mark'
 import { apiFetch } from '@/lib/api'
 
-export default function RedefinirSenha() {
+export default function ResetPassword() {
   const navigate = useNavigate()
   const [params] = useSearchParams()
   const token = params.get('token') ?? ''
@@ -16,7 +16,7 @@ export default function RedefinirSenha() {
   const [error, setError] = useState<string | null>(null)
   const [submitting, setSubmitting] = useState(false)
 
-  if (!token) return <Navigate to="/esqueci-senha" replace />
+  if (!token) return <Navigate to="/forgot-password" replace />
 
   const valid =
     resetPasswordSchema.safeParse({ token, password }).success &&
@@ -31,7 +31,7 @@ export default function RedefinirSenha() {
         method: 'POST',
         body: JSON.stringify({ token, password }),
       })
-      navigate('/entrar', { replace: true })
+      navigate('/login', { replace: true })
     } catch (err) {
       setError(
         err instanceof Error ? err.message : 'Não foi possível salvar a senha'
@@ -83,7 +83,7 @@ export default function RedefinirSenha() {
         </Button>
 
         <Link
-          to="/entrar"
+          to="/login"
           className="text-base font-semibold text-ink-1 underline decoration-hairline-strong"
         >
           Voltar para o login

@@ -49,7 +49,7 @@ const NO_ATTENDEES: SessionAttendee[] = []
 const plural = (count: number, one: string, many: string) =>
   count === 1 ? `1 ${one}` : `${count} ${many}`
 
-export default function Aulas() {
+export default function Sessions() {
   const { sessions, schedule, workouts, users, reload } = useBox()
   const now = useMemo(() => new Date(), [])
   const [day, setDay] = useState(() => isoDate(new Date()))
@@ -216,7 +216,7 @@ export default function Aulas() {
           ) : (
             <p className="text-base text-ink-2">
               Não há horários na grade para {weekDayLabel}. Crie um em{' '}
-              <Link to="/horarios" className="text-accent-text underline">
+              <Link to="/schedule" className="text-accent-text underline">
                 Horários
               </Link>
               .

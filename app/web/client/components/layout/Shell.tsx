@@ -48,7 +48,7 @@ export function Shell() {
   const { user, loading, logout } = useAuth()
 
   if (loading) return null
-  if (!user) return <Navigate to="/entrar" replace />
+  if (!user) return <Navigate to="/login" replace />
 
   if (!user.isAdmin && !user.isCoach) {
     return (

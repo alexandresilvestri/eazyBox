@@ -6,7 +6,7 @@ import { FloatingField } from '@/components/ui-x/FloatingField'
 import { Mark } from '@/components/ui-x/Mark'
 import { apiFetch } from '@/lib/api'
 
-export default function EsqueciSenha() {
+export default function ForgotPassword() {
   const [email, setEmail] = useState('')
   const [sent, setSent] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -78,7 +78,7 @@ export default function EsqueciSenha() {
         )}
 
         <Link
-          to="/entrar"
+          to="/login"
           className="text-base font-semibold text-ink-1 underline decoration-hairline-strong"
         >
           Voltar para o login

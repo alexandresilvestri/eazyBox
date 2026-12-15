@@ -32,7 +32,7 @@ const OPEN_DECISIONS = [
   },
 ]
 
-export default function Ajustes() {
+export default function Settings() {
   const { schedule, sessions } = useBox()
 
   const rules = useMemo(() => {

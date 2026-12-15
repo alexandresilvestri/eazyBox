@@ -41,7 +41,7 @@ type Editing = {
   coachId: string
 }
 
-export default function Horarios() {
+export default function Schedule() {
   const { schedule, users, reload } = useBox()
   const [defaultCapacity, setDefaultCapacity] = useState(DEFAULT_CAPACITY)
   const [editing, setEditing] = useState<Editing | null>(null)

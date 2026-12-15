@@ -17,7 +17,7 @@ const TABS = [
   { href: "/checkin", label: "Check-in", Icon: CheckinIcon },
   { href: "/wod", label: "WOD", Icon: WodIcon },
   { href: "/agenda", label: "Agenda", Icon: CalendarIcon },
-  { href: "/perfil", label: "Perfil", Icon: ProfileIcon },
+  { href: "/profile", label: "Perfil", Icon: ProfileIcon },
 ] as const;
 
 export function AppTabBar() {

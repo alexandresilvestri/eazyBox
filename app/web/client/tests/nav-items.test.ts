@@ -1,7 +1,7 @@
 import { describe, expect, test } from 'bun:test'
 import { navFor } from '../components/layout/nav-items'
 
-const ADMIN_ONLY = ['/clientes', '/coaches']
+const ADMIN_ONLY = ['/members', '/coaches']
 
 describe('navFor', () => {
   test('an admin sees every tab', () => {

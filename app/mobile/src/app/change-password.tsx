@@ -16,7 +16,7 @@ import { colors, layout, MAX_FONT_SCALE, text } from "@/constants/theme";
 import { ApiError } from "@/lib/api";
 import { useAuth } from "@/lib/auth";
 
-export default function AlterarSenhaScreen() {
+export default function ChangePasswordScreen() {
   const router = useRouter();
   const { changePassword } = useAuth();
   const [currentPassword, setCurrentPassword] = useState("");

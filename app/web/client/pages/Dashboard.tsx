@@ -126,7 +126,10 @@ export default function Dashboard() {
               Aulas de hoje
               {dayWorkout ? ` · ${parseWod(dayWorkout.wod).name}` : ''}
             </span>
-            <Link to="/aulas" className="text-sm text-ink-3 hover:text-ink-1">
+            <Link
+              to="/sessions"
+              className="text-sm text-ink-3 hover:text-ink-1"
+            >
               Ver todas →
             </Link>
           </div>
@@ -187,7 +190,7 @@ export default function Dashboard() {
               {fullSessions.map((session) => (
                 <Link
                   key={session.id}
-                  to="/aulas"
+                  to="/sessions"
                   className="flex items-center justify-between gap-3 border-t border-hairline py-2.5 text-md"
                 >
                   <span>Aula das {hourLabel(session.time)} lotada</span>
@@ -196,7 +199,7 @@ export default function Dashboard() {
               ))}
               {users.length - activeMembers.length > 0 ? (
                 <Link
-                  to="/clientes"
+                  to="/members"
                   className="flex items-center justify-between gap-3 border-t border-hairline py-2.5 text-md"
                 >
                   <span>

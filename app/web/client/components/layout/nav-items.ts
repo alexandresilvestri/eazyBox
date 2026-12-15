@@ -7,12 +7,12 @@ export type NavItem = {
 const NAV_ITEMS: NavItem[] = [
   { label: 'Dashboard', path: '/' },
   { label: 'WODs', path: '/wods' },
-  { label: 'Horários', path: '/horarios' },
-  { label: 'Aulas', path: '/aulas' },
-  { label: 'Clientes', path: '/clientes', adminOnly: true },
+  { label: 'Horários', path: '/schedule' },
+  { label: 'Aulas', path: '/sessions' },
+  { label: 'Clientes', path: '/members', adminOnly: true },
   { label: 'Coaches', path: '/coaches', adminOnly: true },
   { label: 'Check-ins', path: '/check-ins' },
-  { label: 'Ajustes', path: '/ajustes' },
+  { label: 'Ajustes', path: '/settings' },
 ]
 
 export const navFor = (isAdmin: boolean) =>

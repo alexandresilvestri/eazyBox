@@ -42,7 +42,7 @@ const roleOf = (user: User): { label: string; tone: Tone } => {
   return { label: 'Aluno', tone: 'plain' }
 }
 
-export default function Clientes() {
+export default function Members() {
   const { users, checkins, sessions, reload } = useBox()
   const [filter, setFilter] = useState<Filter>('all')
   const [query, setQuery] = useState('')

@@ -18,7 +18,7 @@ import { monthAndYear } from "@/lib/format";
 import { usePref } from "@/lib/prefs";
 import { streakOf } from "@/lib/sessions";
 
-export default function PerfilScreen() {
+export default function ProfileScreen() {
   const router = useRouter();
   const { user, logout } = useAuth();
   const { checkins, trained } = useBox();
@@ -67,7 +67,7 @@ export default function PerfilScreen() {
             icon={<LockIcon />}
             label="Alterar senha"
             divided
-            onPress={() => router.push("/alterar-senha")}
+            onPress={() => router.push("/change-password")}
           />
         </View>
       </Section>

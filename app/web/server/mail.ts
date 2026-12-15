@@ -16,7 +16,7 @@ export const sendPasswordReset = async (to: string, token: string) => {
     throw new Error('RESEND_API_KEY, RESEND_FROM or APP_URL is not set')
   }
 
-  const link = `${APP_URL}/redefinir-senha?token=${encodeURIComponent(token)}`
+  const link = `${APP_URL}/reset-password?token=${encodeURIComponent(token)}`
 
   const res = await fetch(RESEND_ENDPOINT, {
     method: 'POST',

@@ -96,7 +96,7 @@ export default function LoginScreen() {
             />
             <GhostButton
               label="Esqueci a senha"
-              onPress={() => router.push("/esqueci-senha")}
+              onPress={() => router.push("/forgot-password")}
             />
             <Text style={styles.footerNote}>
               Sua conta é criada pela box.

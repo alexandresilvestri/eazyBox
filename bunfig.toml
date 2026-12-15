@@ -1,5 +1,5 @@
 [install]
-# Usa o registry padrão do npm para resolver pacotes
+# Uses the default npm registry to resolve packages
 registry = "https://registry.npmjs.org"
 
 [install.cache]

@@ -14,7 +14,7 @@ import { Field } from "@/components/ui/field";
 import { colors, layout, MAX_FONT_SCALE, text } from "@/constants/theme";
 import { ApiError, apiFetch } from "@/lib/api";
 
-export default function EsqueciSenhaScreen() {
+export default function ForgotPasswordScreen() {
   const router = useRouter();
   const [email, setEmail] = useState("");
   const [sent, setSent] = useState(false);

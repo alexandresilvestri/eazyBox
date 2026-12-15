@@ -1,16 +1,16 @@
 import { BrowserRouter, Navigate, Outlet, Route, Routes } from 'react-router'
 import { AuthProvider, useAuth } from '@/auth-context'
 import { Shell } from '@/components/layout/Shell'
-import Ajustes from '@/pages/Ajustes'
-import Aulas from '@/pages/Aulas'
+import Settings from '@/pages/Settings'
+import Sessions from '@/pages/Sessions'
 import Checkins from '@/pages/Checkins'
-import Clientes from '@/pages/Clientes'
+import Members from '@/pages/Members'
 import Coaches from '@/pages/Coaches'
 import Dashboard from '@/pages/Dashboard'
-import Entrar from '@/pages/Entrar'
-import EsqueciSenha from '@/pages/EsqueciSenha'
-import Horarios from '@/pages/Horarios'
-import RedefinirSenha from '@/pages/RedefinirSenha'
+import Login from '@/pages/Login'
+import ForgotPassword from '@/pages/ForgotPassword'
+import Schedule from '@/pages/Schedule'
+import ResetPassword from '@/pages/ResetPassword'
 import Wods from '@/pages/Wods'
 
 function RequireAdmin() {
@@ -23,20 +23,20 @@ export default function App() {
     <AuthProvider>
       <BrowserRouter>
         <Routes>
-          <Route path="/entrar" element={<Entrar />} />
-          <Route path="/esqueci-senha" element={<EsqueciSenha />} />
-          <Route path="/redefinir-senha" element={<RedefinirSenha />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/forgot-password" element={<ForgotPassword />} />
+          <Route path="/reset-password" element={<ResetPassword />} />
           <Route element={<Shell />}>
             <Route index element={<Dashboard />} />
             <Route path="wods" element={<Wods />} />
-            <Route path="horarios" element={<Horarios />} />
-            <Route path="aulas" element={<Aulas />} />
+            <Route path="schedule" element={<Schedule />} />
+            <Route path="sessions" element={<Sessions />} />
             <Route element={<RequireAdmin />}>
-              <Route path="clientes" element={<Clientes />} />
+              <Route path="members" element={<Members />} />
               <Route path="coaches" element={<Coaches />} />
             </Route>
             <Route path="check-ins" element={<Checkins />} />
-            <Route path="ajustes" element={<Ajustes />} />
+            <Route path="settings" element={<Settings />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Route>
         </Routes>

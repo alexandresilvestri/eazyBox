@@ -9,7 +9,7 @@ src/app/                expo-router routes
   _layout.tsx           fonts, AuthProvider, Stack
   login.tsx             redirects to / once a user exists
   (tabs)/_layout.tsx    auth gate, BoxProvider, Tabs with the custom bar
-  (tabs)/*.tsx          Início, Check-in, WOD, Agenda, Perfil
+  (tabs)/*.tsx          index, checkin, wod, agenda, profile
 src/components/         app-tab-bar.tsx and ui/ primitives
 src/constants/theme.ts  the only place colors, fonts, radii and type sizes live
 src/lib/                api, auth, storage, box, sessions, format, prefs, hooks

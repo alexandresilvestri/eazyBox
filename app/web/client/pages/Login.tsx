@@ -12,7 +12,7 @@ const HIGHLIGHTS = [
   { value: '7', detail: 'dias de grade fixa' },
 ]
 
-export default function Entrar() {
+export default function Login() {
   const { user, loading, login } = useAuth()
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
@@ -113,7 +113,7 @@ export default function Entrar() {
             Sessão renovada automaticamente.
           </span>
           <Link
-            to="/esqueci-senha"
+            to="/forgot-password"
             className="text-base font-semibold text-ink-1 underline decoration-hairline-strong"
           >
             Esqueci a senha

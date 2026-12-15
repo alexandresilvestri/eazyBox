@@ -167,7 +167,7 @@ describe('the reset email', () => {
     expect(sent.subject).toContain('senha')
 
     const href = sent.html.match(/href="([^"]+)"/)?.[1]
-    expect(href).toContain(`${process.env.APP_URL}/redefinir-senha?token=`)
+    expect(href).toContain(`${process.env.APP_URL}/reset-password?token=`)
 
     const token = new URL(href as string).searchParams.get('token') as string
     expect((await reset(token)).status).toBe(204)

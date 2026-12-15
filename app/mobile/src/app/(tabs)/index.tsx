@@ -56,7 +56,7 @@ export default function HomeScreen() {
         </View>
         {user ? (
           <Pressable
-            onPress={() => router.navigate("/perfil")}
+            onPress={() => router.navigate("/profile")}
             hitSlop={12}
             accessibilityRole="button"
             accessibilityLabel="Abrir perfil"
